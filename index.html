@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!--
+  MI PORTAFOLIO · Sábado 1
+
+  Esto es un comentario: el navegador NO lo muestra. Son notas para ti.
+  Vamos a llenar este archivo paso a paso en la clase.
+
+  Reglas para que todo funcione:
+  - Cada vez que cambies algo: Ctrl+S para guardar y F5 en el navegador.
+  - Casi todas las etiquetas se abren y se cierran: <h1> ... </h1>
+  - Los nombres de archivo en minúsculas y sin espacios ni acentos.
+  - Tus imágenes van dentro de la carpeta "imagenes".
+-->
+<html lang="es">
+
+<head>
+  <!-- Lo que va en <head> no se ve en la página: es configuración -->
+  <meta charset="UTF-8"> <!-- para que se vean los acentos y la ñ -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- para que funcione en celular -->
+
+  <!-- PASO 1: cambia "Mi portafolio" por tu nombre. Es el texto de la pestaña del navegador -->
+  <title>VICTOR NOE CARROLA RODRIGUEZ</title>
+</head>
+
+<body>
+  <!-- Lo que va en <body> sí se ve en la página -->
+
+  <!-- Si ves esta frase en Chrome, tu página ya funciona. La borramos en el paso 2 -->
+   <header id="inicio">
+    <h1> Victor Noe Carrola Rodriguez </h1>
+      <p> suelo hacer dibujos, me gustan los juegos de habilidad y/o estrategia </p>
+        <nav>
+          <a href="#inicio"> Inicio</a>
+          <a href="#trabajos">Trabajos </a>
+          <a href="#contacto">Contacto </a>
+        </nav>
+   </header>
+  <!--
+    PASO 2: ENCABEZADO
+    Primero borra la línea de arriba que dice "¡Si puedes leer esto...!"
+    Va dentro de <header id="inicio"> ... </header>
+    - <h1> con tu nombre
+    - <p> con una frase sobre ti (qué haces, qué te gusta)
+    - <nav> con 3 enlaces: <a href="#inicio">, <a href="#trabajos"> y <a href="#contacto">
+      (si haces la sección "Sobre mí", agrega también <a href="#sobre-mi">)
+      El # lleva a la sección que tenga ese id en esta misma página.
+  -->
+
+
+  <main>
+    <!-- <main> guarda el contenido principal de la página -->
+      <section id="trabajos">
+        <h2> Trabajos</h2>
+        <article>
+          <img src="imagenes/trabajo-1-1.png" alt="icaro intentando saciar su obsecion">
+          <h3>icaro despair</h3>
+          <p>el proposito es intentar alcanzar una meta imposible en este caso el token de forntie 
+            mientras dedalo el padre de icaro te persigue, pues intenta que caigas en una desesperacion</p>
+          <p>Tecnologias: Unity y c#</p>
+          </article>
+        <article>
+          <img src="imagenes/trabajo-2-1.gif" alt="fragmento de una seudoanimatic">
+          <h3>levantate caballero</h3>
+          <p>seudo animatic homenaje a un videojuego usando mis dibujos y motores gratuitos</p>
+          <p>Tecnologias: ibispaint y alight motion </p>
+        </article>
+        <article>
+          <img src="imagenes/trabajo3-1.png" alt="prototipo fallido de un boss rush lineal">
+          <h3>LOG concept</h3>
+          <p>el proposito de este proyecto era mesclar un pakour entre salas y jefes, 
+            se quedo en fase de concepto el proyecto me supero</p>
+          <p>Tecnologias: Unity y C#</p>
+        </article>
+      </section>
+
+    <!--
+      PASO 3: TRABAJOS
+      Va dentro de <section id="trabajos"> ... </section>
+      - <h2> con el título de la sección
+      - 3 <article>, uno por cada trabajo. Cada uno lleva:
+          <img src="imagenes/trabajo-1.svg" alt="describe la imagen">
+          <h3> con el nombre del proyecto
+          <p> con una descripción corta
+      El alt es lo que lee una persona que no puede ver la imagen. Descríbela bien.
+      Truco: haz el primer <article>, cópialo y pégalo dos veces, y cambia los textos.
+    -->
+
+      <section id="contacto">
+        <h2>contacto</h2>
+        <form>
+          <label for="nombre">Nombre:</label> 
+          <input type="text" id="nombre" name="nombre"> 
+          <label for="correo">Correo:</label> 
+          <input type="email" id="correo" name="correo">
+          <label for="mensaje">Mensaje:</label> 
+          <textarea id="mensaje" name="mensaje"></textarea>              
+          <button type="submit">Enviar</button>>
+        </form>
+        
+      </section>
+    <!--
+      PASO 4: CONTACTO
+      Va dentro de <section id="contacto"> ... </section>
+      - <h2> con el título
+      - <form> con:
+          <label> + <input type="text">   para el nombre
+          <label> + <input type="email">  para el correo
+          <label> + <textarea>            para el mensaje
+          <button> para enviar
+      Por ahora el formulario no envía nada: solo es la estructura.
+    -->
+
+
+  </main>
+
+  <footer>
+    <p>@2026 Victor Noe Carrola Rodriguez</p>
+    <a href="https://github.com/Jacker-02" target="_blank">My GitHub</a>
+  </footer>
+
+  <!--
+    PASO 5: PIE DE PÁGINA
+    Va dentro de <footer> ... </footer>
+    - <p> con el año y tu nombre: © 2026 Tu nombre
+    - Enlaces a tus redes (Behance, Instagram, LinkedIn) con target="_blank"
+      para que se abran en otra pestaña.
+  -->
+
+
+</body>
+</html>
