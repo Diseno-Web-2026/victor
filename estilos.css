@@ -1,0 +1,99 @@
+:root {
+  --fondo: #FFFFFF;
+  --texto: #1A1A1A;
+  --azul: blue;
+  --borde: #E5E5E5;
+  --acento: #9A9A9A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+}
+#trabajos {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+#trabajos h2 {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+/* Acomoda las 3 fichas en columnas */
+.grid-trabajos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Estilo de cada tarjeta */
+.ficha {
+  background-color: #1e1e24; /* Fondo oscuro que va bien con videojuegos/arte */
+  color: #f4f4f4;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease;
+}
+
+.ficha:hover {
+  transform: translateY(-5px);
+}
+
+/* Controla el tamaño del PNG y el GIF para que midan lo mismo */
+.ficha img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.ficha-info {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.ficha-info h3 {
+  margin-bottom: 0.6rem;
+  font-size: 1.3rem;
+}
+
+.ficha-info .descripcion {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #cccccc;
+  margin-bottom: 1rem;
+  flex-grow: 1; /* Empuja las tecnologías y el botón hacia abajo */
+}
+
+.ficha-info .tecnologias {
+  font-size: 0.85rem;
+  color: #a0a0b0;
+  margin-bottom: 1rem;
+}
+
+.btn-ver {
+  display: inline-block;
+  text-align: center;
+  padding: 0.6rem 1rem;
+  background-color: #4f46e5;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.btn-ver:hover {
+  background-color: #4338ca;
+}
